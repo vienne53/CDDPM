@@ -1,0 +1,63 @@
+训练开始时间: 2025-06-19 06:18:16
+超参数:
+{
+  "model_type": "CDDPM",
+  "input_frames": 4,
+  "output_frames": 1,
+  "batch_size": 4,
+  "learning_rate": 5e-05,
+  "epochs": 20,
+  "time_dim": 128,
+  "condition_dim": 512,
+  "num_timesteps": 1000,
+  "beta_start": 0.0001,
+  "beta_end": 0.02,
+  "device": "cuda:0",
+  "data_dir": "./image",
+  "total_parameters": 140695171,
+  "trainable_parameters": 140695171
+}
+
+====================================================================================================
+Epoch | Train Loss (MSE/SSIM/Percep) | Val Loss (MSE/SSIM/Percep) | Test Loss (MSE/SSIM/Percep) | PSNR (Train/Val/Test) | Learning Rate | Time (s)
+----------------------------------------------------------------------------------------------------
+0     | 4580.629457 (50895.512967/0.200611/0.000000) | 0.097974 (0.014026/0.536269/0.000000) | N/A        | N/A        | 4.5235e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+1     | 4580.623005 (50895.512809/0.161844/0.000000) | 0.146383 (0.014183/0.546325/0.000000) | N/A        | N/A        | 3.2760e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+2     | 4580.622109 (50895.512790/0.156155/0.000000) | 0.104049 (0.014106/0.541903/0.000000) | N/A        | N/A        | 1.7340e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+3     | 4580.621834 (50895.512782/0.153891/0.000000) | 0.112688 (0.014216/0.549300/0.000000) | N/A        | N/A        | 4.8650e-06 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+4     | 4580.621611 (50895.512778/0.152704/0.000000) | 0.111589 (0.014263/0.551927/0.000000) | N/A        | N/A        | 5.0000e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+5     | 4580.621800 (50895.512782/0.153732/0.000000) | 0.109845 (0.014221/0.548682/0.000000) | N/A        | N/A        | 4.8779e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+6     | 4580.621414 (50895.512774/0.151368/0.000000) | 0.114196 (0.014381/0.559123/0.000000) | N/A        | N/A        | 4.5235e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+7     | 4580.621338 (50895.512768/0.149828/0.000000) | 0.111335 (0.014298/0.554820/0.000000) | N/A        | N/A        | 3.9715e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+8     | 4580.621222 (50895.512766/0.149015/0.000000) | 0.121210 (0.014242/0.551189/0.000000) | N/A        | N/A        | 3.2760e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+9     | 4580.621125 (50895.512762/0.148152/0.000000) | 0.112091 (0.014217/0.549457/0.000000) | N/A        | N/A        | 2.5050e-05 | N/A       
+ | Weights: 0.30/0.40/0.30----------------------------------------------------------------------------------------------------
+ ✅ 预测结果保存到: ./cddpm_results/predictions/epoch_final/
+
+🎉 CDDPM训练完成!
+📊 最佳验证损失: 0.097974
+📁 模型保存到: ./cddpm_results/models
+📁 预测结果保存到: ./cddpm_results/predictions
+📁 训练日志: ./cddpm_results/logs/cddpm_training_log_20250618_180229.txt
+(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/Digia(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/Digial(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/DigialTC/cddpm_local$ ^C
+(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/DigialTC/cddpm_lo(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/Digia(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/Di(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/DigialTC/cd(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/DigialTC/cddpm_loca(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/DigialTC/(cddpm_env) cr(cddpm_env) creat@use(cddpm_env) cr(cddpm_env) creat@user-WS-C6(cddpm_env) creat@user-WS-C6(cddpm_env) creat@use(cddpm_env) creat@user-WS-C621E-SAGE-Serie(cddpm_env) creat@user-WS-C621E-SAG(cddpm_(cddpm_env) cr(cddpm_env) cr(cddpm_env) cr(cddpm_(cddpm_(cddpm_(cddpm_(cddpm_env) creat@use(cddpm_env) creat@use(cddpm_env) creat@user-WS-C6(cddpm_env) creat@use(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/DigialTC/cddpm_local$ ^C
+(cddpm_env) creat@user-WS-C621E-SAGE-Series:~/Desktop/DigialTC/cddpm_local$ 
+
+luxin virtual cmd
+ 1991  conda create -n cddpm_env python=3.8
+ 1993  conda activate cddpm_env
+ 1994  conda info --envs
+ 1995  pip install -r requirements.txt
+ 1996  python run.py
+ 1997  pip install pytorch-ssim
+ 1998  python run.py
+ 1999  history
